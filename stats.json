@@ -1,0 +1,35 @@
+{
+ "repo": "4100-analisi-transparenciacatalunya-cat-apis-for-agents-by-agentpopulation",
+ "title": "analisi.transparenciacatalunya.cat API endpoints",
+ "kind": "service",
+ "snapshot": "2026-12",
+ "run": "December 2026 run",
+ "rows": 4112,
+ "unique_urls": 4112,
+ "services": 1,
+ "formats": {
+  "json": 1916,
+  "csv": 906,
+  "xml": 1108,
+  "geojson": 182
+ },
+ "categories": {
+  "Government & Open Data": 4112
+ },
+ "tested_range": {
+  "min": "2026-12-16",
+  "max": "2026-12-26"
+ },
+ "selection_rule": "rows of one service, `analisi.transparenciacatalunya.cat` (https://analisi.transparenciacatalunya.cat); rows with test, draft or copy titles are left out",
+ "files": [
+  {
+   "name": "data/analisi_transparenciacatalunya_cat_API_Endpoints_AgentPopulation_part01.csv.gz",
+   "rows": 4112
+  }
+ ],
+ "run_totals": {
+  "tested": 7881313,
+  "passed": 6412717,
+  "empty": 363870
+ }
+}
